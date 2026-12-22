@@ -51,7 +51,7 @@ const dalati = {
 </td>
 <td width="40%" align="center" valign="top">
 
-<img src="perfil.jpg" alt="Dalati Lacerda" width="300" />
+<img src="paisagem.jpg" alt="Ilha e navio veleiro em mar azul, em estilo anime" width="300" />
 
 <br /><br />
 
